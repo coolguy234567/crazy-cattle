@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Crazy Cattle 3D</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background-color: #111;
+      color: white;
+      text-align: center;
+    }
+
+    header {
+      background: #1f1f1f;
+      padding: 20px;
+      font-size: 28px;
+      font-weight: bold;
+    }
+
+    .container {
+      padding: 20px;
+    }
+
+    iframe {
+      max-width: 100%;
+      border-radius: 12px;
+      box-shadow: 0 0 20px rgba(0,0,0,0.5);
+    }
+
+    footer {
+      margin-top: 20px;
+      padding: 10px;
+      background: #1f1f1f;
+      font-size: 14px;
+      color: #aaa;
+    }
+
+    button {
+      margin-top: 15px;
+      padding: 10px 20px;
+      font-size: 16px;
+      border: none;
+      border-radius: 8px;
+      background-color: #00c853;
+      color: white;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background-color: #00a844;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    🐄 Crazy Cattle 3D
+  </header>
+
+  <div class="container">
+    <h2>Play the Game Below</h2>
+
+    <iframe src="https://ozgames.io/crazy-cattle-3d.embed" width="1000" height="600" frameborder="0" scrolling="none"></iframe>
+
+    <br>
+    <button onclick="reloadGame()">Reload Game</button>
+  </div>
+
+  <footer>
+    © 2026 Game Hub | Built by Aiden
+  </footer>
+
+  <script>
+    function reloadGame() {
+      const iframe = document.querySelector("iframe");
+      iframe.src = iframe.src;
+    }
+  </script>
+
+</body>
+</html>
